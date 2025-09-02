@@ -1,15 +1,14 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <Othello />
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import Othello from './components/OthelloGame.vue'
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    Othello
   }
 }
 </script>
@@ -22,5 +21,6 @@ export default {
   text-align: center;
   color: #2c3e50;
   margin-top: 60px;
+  height: 100%;
 }
 </style>
